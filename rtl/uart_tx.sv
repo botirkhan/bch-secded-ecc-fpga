@@ -11,7 +11,8 @@ module uart_tx #(
 );
   logic [9:0]  sh;
   logic [3:0]  nbits;
-  logic [$clog2(CLKS_PER_BIT+1)-1:0] cnt;
+  localparam int CW = $clog2(CLKS_PER_BIT + 1);
+  logic [CW-1:0] cnt;
 
   assign busy = (nbits != 0);
 
@@ -27,7 +28,7 @@ module uart_tx #(
       end
     end else begin
       txd <= sh[0];
-      if (cnt == CLKS_PER_BIT - 1) begin
+      if (cnt == CW'(CLKS_PER_BIT - 1)) begin
         cnt   <= '0;
         sh    <= {1'b1, sh[9:1]};
         nbits <= nbits - 4'd1;

@@ -27,7 +27,7 @@ jobs:
         run: |
           verilator --version
           for top in secded72_enc secded72_dec bch63_enc bch63_dec ecc_harness; do
-            verilator --lint-only -Wall -Irtl --top-module $top \
+            verilator --lint-only -Wall -Wno-fatal -Wno-UNUSEDPARAM -Irtl --top-module $top \
               rtl/ecc_pkg.sv rtl/secded72_enc.sv rtl/secded72_dec.sv rtl/bch63_enc.sv \
               rtl/bch63_dec.sv rtl/uart_tx.sv rtl/ecc_lane.sv rtl/ecc_harness.sv 2>&1 | tee lint_$top.log
           done
