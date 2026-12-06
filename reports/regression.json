@@ -1,0 +1,915 @@
+{
+ "sim": "xsim",
+ "config": {
+  "sim": "xsim",
+  "seeds": 8,
+  "words": 4,
+  "hseeds": 2,
+  "hwords": 40000,
+  "mutate": true,
+  "only": null,
+  "expect": "pass"
+ },
+ "clean": [
+  {
+   "kind": "codec",
+   "seed": 1,
+   "gap": 0,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 15031,
+   "outcome": {
+    "secded": {
+     "2:detected": 10227,
+     "3:detected": 1331,
+     "4:detected": 996,
+     "3:miscorrected": 1669,
+     "0:clean": 503,
+     "1:corrected": 294,
+     "4:miscorrected": 4
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "3:miscorrected": 1381,
+     "0:clean": 503,
+     "3:detected": 1619,
+     "1:corrected": 258,
+     "4:detected": 492,
+     "4:miscorrected": 508
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 5.3,
+   "log": "codec_s1_g0.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 2,
+   "gap": 10,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 16693,
+   "outcome": {
+    "secded": {
+     "2:detected": 10227,
+     "3:miscorrected": 1681,
+     "3:detected": 1319,
+     "4:detected": 988,
+     "0:clean": 503,
+     "1:corrected": 294,
+     "4:miscorrected": 12
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "3:miscorrected": 1432,
+     "3:detected": 1568,
+     "4:detected": 498,
+     "0:clean": 503,
+     "4:miscorrected": 502,
+     "1:corrected": 258
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 4.1,
+   "log": "codec_s2_g10.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 3,
+   "gap": 25,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 19972,
+   "outcome": {
+    "secded": {
+     "2:detected": 10227,
+     "0:clean": 503,
+     "4:detected": 996,
+     "3:detected": 1306,
+     "3:miscorrected": 1694,
+     "1:corrected": 294,
+     "4:miscorrected": 4
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "0:clean": 503,
+     "3:detected": 1582,
+     "3:miscorrected": 1418,
+     "4:detected": 514,
+     "4:miscorrected": 486,
+     "1:corrected": 258
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 4.0,
+   "log": "codec_s3_g25.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 4,
+   "gap": 40,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 25213,
+   "outcome": {
+    "secded": {
+     "3:detected": 1305,
+     "2:detected": 10227,
+     "3:miscorrected": 1695,
+     "0:clean": 503,
+     "4:detected": 988,
+     "1:corrected": 294,
+     "4:miscorrected": 12
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "3:miscorrected": 1425,
+     "4:detected": 507,
+     "1:corrected": 258,
+     "3:detected": 1575,
+     "0:clean": 503,
+     "4:miscorrected": 493
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.9,
+   "log": "codec_s4_g40.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 5,
+   "gap": 5,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 15787,
+   "outcome": {
+    "secded": {
+     "2:detected": 10227,
+     "3:miscorrected": 1671,
+     "4:detected": 993,
+     "0:clean": 503,
+     "1:corrected": 294,
+     "3:detected": 1329,
+     "4:miscorrected": 7
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "0:clean": 503,
+     "3:detected": 1611,
+     "3:miscorrected": 1389,
+     "4:miscorrected": 488,
+     "4:detected": 512,
+     "1:corrected": 258
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.9,
+   "log": "codec_s5_g5.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 6,
+   "gap": 15,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 17665,
+   "outcome": {
+    "secded": {
+     "3:miscorrected": 1676,
+     "1:corrected": 294,
+     "2:detected": 10227,
+     "4:detected": 983,
+     "3:detected": 1324,
+     "0:clean": 503,
+     "4:miscorrected": 17
+    },
+    "bch": {
+     "1:corrected": 258,
+     "2:corrected": 7815,
+     "4:detected": 537,
+     "3:miscorrected": 1433,
+     "3:detected": 1567,
+     "0:clean": 503,
+     "4:miscorrected": 463
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.9,
+   "log": "codec_s6_g15.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 7,
+   "gap": 30,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 21492,
+   "outcome": {
+    "secded": {
+     "3:miscorrected": 1703,
+     "3:detected": 1297,
+     "2:detected": 10227,
+     "4:detected": 998,
+     "1:corrected": 294,
+     "0:clean": 503,
+     "4:miscorrected": 2
+    },
+    "bch": {
+     "2:corrected": 7815,
+     "4:detected": 521,
+     "3:miscorrected": 1453,
+     "0:clean": 503,
+     "3:detected": 1547,
+     "1:corrected": 258,
+     "4:miscorrected": 479
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.9,
+   "log": "codec_s7_g30.log"
+  },
+  {
+   "kind": "codec",
+   "seed": 8,
+   "gap": 50,
+   "n_secded": 15024,
+   "n_bch": 12576,
+   "checks": 178176,
+   "mismatches": 0,
+   "cycles": 30408,
+   "outcome": {
+    "secded": {
+     "4:detected": 990,
+     "2:detected": 10227,
+     "3:detected": 1358,
+     "0:clean": 503,
+     "4:miscorrected": 10,
+     "3:miscorrected": 1642,
+     "1:corrected": 294
+    },
+    "bch": {
+     "3:detected": 1559,
+     "4:miscorrected": 464,
+     "2:corrected": 7815,
+     "3:miscorrected": 1441,
+     "4:detected": 536,
+     "0:clean": 503,
+     "1:corrected": 258
+    }
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 4.1,
+   "log": "codec_s8_g50.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 81985529216486895,
+   "mode": 0,
+   "ncyc": 40000,
+   "rungap": 0,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 10022,
+     "w1": 9953,
+     "w2": 9954,
+     "w3": 10071,
+     "clean": 10022,
+     "corr": 9953,
+     "det": 14434,
+     "silent": 5591,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 9943,
+     "w1": 9957,
+     "w2": 10011,
+     "w3": 10089,
+     "clean": 9943,
+     "corr": 19968,
+     "det": 5311,
+     "silent": 4778,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 6.1,
+   "log": "harness_s123456789abcdef_m0_g0.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 81985529216486895,
+   "mode": 1,
+   "ncyc": 40000,
+   "rungap": 0,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 40000,
+     "w2": 0,
+     "w3": 0,
+     "clean": 0,
+     "corr": 40000,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 40000,
+     "w2": 0,
+     "w3": 0,
+     "clean": 0,
+     "corr": 40000,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.4,
+   "log": "harness_s123456789abcdef_m1_g0.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 81985529216486895,
+   "mode": 2,
+   "ncyc": 40000,
+   "rungap": 0,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 0,
+     "w2": 40000,
+     "w3": 0,
+     "clean": 0,
+     "corr": 0,
+     "det": 40000,
+     "silent": 0,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 0,
+     "w2": 40000,
+     "w3": 0,
+     "clean": 0,
+     "corr": 40000,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.4,
+   "log": "harness_s123456789abcdef_m2_g0.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 81985529216486895,
+   "mode": 3,
+   "ncyc": 40000,
+   "rungap": 0,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 40000,
+     "clean": 0,
+     "corr": 0,
+     "det": 17509,
+     "silent": 22491,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 40000,
+     "w0": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 40000,
+     "clean": 0,
+     "corr": 0,
+     "det": 20923,
+     "silent": 19077,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.6,
+   "log": "harness_s123456789abcdef_m3_g0.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 54324594788340276,
+   "mode": 0,
+   "ncyc": 40000,
+   "rungap": 20,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 8064,
+     "w1": 8055,
+     "w2": 8020,
+     "w3": 8015,
+     "clean": 8064,
+     "corr": 8055,
+     "det": 11436,
+     "silent": 4599,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 8094,
+     "w1": 8003,
+     "w2": 8073,
+     "w3": 7984,
+     "clean": 8094,
+     "corr": 16076,
+     "det": 4262,
+     "silent": 3722,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.2,
+   "log": "harness_sc0ffee5eed1234_m0_g20.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 54324594788340276,
+   "mode": 1,
+   "ncyc": 40000,
+   "rungap": 20,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 32154,
+     "w2": 0,
+     "w3": 0,
+     "clean": 0,
+     "corr": 32154,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 32154,
+     "w2": 0,
+     "w3": 0,
+     "clean": 0,
+     "corr": 32154,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.3,
+   "log": "harness_sc0ffee5eed1234_m1_g20.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 54324594788340276,
+   "mode": 2,
+   "ncyc": 40000,
+   "rungap": 20,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 0,
+     "w2": 32154,
+     "w3": 0,
+     "clean": 0,
+     "corr": 0,
+     "det": 32154,
+     "silent": 0,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 0,
+     "w2": 32154,
+     "w3": 0,
+     "clean": 0,
+     "corr": 32154,
+     "det": 0,
+     "silent": 0,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.2,
+   "log": "harness_sc0ffee5eed1234_m2_g20.log"
+  },
+  {
+   "kind": "harness",
+   "seed": 54324594788340276,
+   "mode": 3,
+   "ncyc": 40000,
+   "rungap": 20,
+   "counters": {
+    "S": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 32154,
+     "clean": 0,
+     "corr": 0,
+     "det": 13945,
+     "silent": 18209,
+     "fail": 0
+    },
+    "B": {
+     "cyc": 40021,
+     "words": 32154,
+     "w0": 0,
+     "w1": 0,
+     "w2": 0,
+     "w3": 32154,
+     "clean": 0,
+     "corr": 0,
+     "det": 16986,
+     "silent": 15168,
+     "fail": 0
+    }
+   },
+   "checks": 22,
+   "errors": [],
+   "pass": true,
+   "time_s": 5.3,
+   "log": "harness_sc0ffee5eed1234_m3_g20.log"
+  }
+ ],
+ "mutants": {
+  "BUG_SECDED_HCOL": {
+   "desc": "SECDED decoder uses the wrong H column for data bit 37",
+   "caught": true,
+   "first": "codec: SD vector 27: (data,corr,unc)=(2b2915e2a02823ec,1,0) != (2b2925e2a02823ec,1,0) [3 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "SD vector 27: (data,corr,unc)=(2b2915e2a02823ec,1,0) != (2b2925e2a02823ec,1,0) [3 errors]",
+      "SD vector 33: (data,corr,unc)=(6821672b532135b6,1,0) != (68216f2b532135b6,1,0) [3 errors]",
+      "SD vector 34: (data,corr,unc)=(e48f8a794654aeba,1,0) != (e48fba794654aeba,1,0) [3 errors]",
+      "SD vector 35: (data,corr,unc)=(5d38e377c4861804,1,0) != (5d58e377c4861804,1,0) [3 errors]",
+      "SD vector 42: (data,corr,unc)=(6e1fb6adcee9a4fd,0,1) != (6e1fb6adcee9a4fd,0,0) [0 errors]",
+      "SD vector 57: (data,corr,unc)=(5c368066b07cfd1a,1,0) != (5c368066a87cfd1a,1,0) [3 errors]",
+      "SD vector 86: (data,corr,unc)=(52dd34968744d3c0,1,0) != (52dd34d68744d3c0,1,0) [1 errors]",
+      "SD vector 87: (data,corr,unc)=(df28f2aa6879bb0c,1,0) != (df28f2aa6879bf0c,0,1) [3 errors]"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "S.clean: rtl 790 != model 1562",
+      "S.corr: rtl 788 != model 1619",
+      "S.det: rtl 3361 != model 2354",
+      "S.silent: rtl 1454 != model 858",
+      "S.fail: rtl 1605 != model 0",
+      "S: 1605 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_SECDED_CHKPOS": {
+   "desc": "SECDED single error in a check bit not recognised (flagged uncorrectable)",
+   "caught": true,
+   "first": "codec: SD vector 33: (data,corr,unc)=(68216f2b532135b6,0,1) != (68216f2b532135b6,1,0) [3 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "SD vector 33: (data,corr,unc)=(68216f2b532135b6,0,1) != (68216f2b532135b6,1,0) [3 errors]",
+      "SD vector 147: (data,corr,unc)=(9ad54d7d7ae01ce4,0,1) != (9ad54d7d7ae01ce4,1,0) [3 errors]",
+      "SD vector 259: (data,corr,unc)=(7c1d933dd91ba3ce,0,1) != (7c1d933dd91ba3ce,1,0) [3 errors]",
+      "SD vector 343: (data,corr,unc)=(16f154a3ed5789ee,0,1) != (16f154a3ed5789ee,1,0) [3 errors]",
+      "SD vector 404: (data,corr,unc)=(db47e4f13776c67b,0,1) != (db47e4f13776c67b,1,0) [3 errors]",
+      "SD vector 413: (data,corr,unc)=(ac81ea336cf7e6d4,0,1) != (ac81ea336cf7e6d4,1,0) [3 errors]",
+      "SD vector 430: (data,corr,unc)=(1fb7f62800375c0d,0,1) != (1fb7f62800375c0d,1,0) [1 errors]",
+      "SD vector 446: (data,corr,unc)=(a8e51821620bf8a0,0,1) != (a8e51821620bf8a0,1,0) [3 errors]"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "S.corr: rtl 1439 != model 1619",
+      "S.det: rtl 2624 != model 2354",
+      "S.silent: rtl 768 != model 858",
+      "S.fail: rtl 180 != model 0",
+      "S: 180 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_SECDED_NOMATCH": {
+   "desc": "SECDED odd syndrome with no matching column reported as corrected",
+   "caught": true,
+   "first": "codec: SD vector 1: (data,corr,unc)=(18d7900918bff073,1,0) != (18d7900918bff073,0,1) [3 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "SD vector 1: (data,corr,unc)=(18d7900918bff073,1,0) != (18d7900918bff073,0,1) [3 errors]",
+      "SD vector 6: (data,corr,unc)=(cc4ccc82d6a26754,1,0) != (cc4ccc82d6a26754,0,1) [3 errors]",
+      "SD vector 21: (data,corr,unc)=(70b44e58801d8d30,1,0) != (70b44e58801d8d30,0,1) [3 errors]",
+      "SD vector 24: (data,corr,unc)=(f0831f004d52de70,1,0) != (f0831f004d52de70,0,1) [3 errors]",
+      "SD vector 41: (data,corr,unc)=(24c5612a9110ea6e,1,0) != (24c5612a9110ea6e,0,1) [3 errors]",
+      "SD vector 52: (data,corr,unc)=(76375854c16ef9a7,1,0) != (76375854c16ef9a7,0,1) [3 errors]",
+      "SD vector 85: (data,corr,unc)=(fdfdba92a637700,1,0) != (fdfdba92a637700,0,1) [3 errors]",
+      "SD vector 87: (data,corr,unc)=(df28f2aa6879bf0c,1,0) != (df28f2aa6879bf0c,0,1) [3 errors]"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "S.det: rtl 1606 != model 2354",
+      "S.silent: rtl 1606 != model 858"
+     ]
+    }
+   ]
+  },
+  "BUG_SECDED_DED": {
+   "desc": "SECDED even (double-error) syndrome not flagged",
+   "caught": true,
+   "first": "codec: SD vector 0: (data,corr,unc)=(1fb7f62900375c0c,0,0) != (1fb7f62900375c0c,0,1) [2 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "SD vector 0: (data,corr,unc)=(1fb7f62900375c0c,0,0) != (1fb7f62900375c0c,0,1) [2 errors]",
+      "SD vector 2: (data,corr,unc)=(53dd34d68544d3c0,0,0) != (53dd34d68544d3c0,0,1) [2 errors]",
+      "SD vector 3: (data,corr,unc)=(c234472f5958796a,0,0) != (c234472f5958796a,0,1) [2 errors]",
+      "SD vector 4: (data,corr,unc)=(ad615a3e80c6b4bd,0,0) != (ad615a3e80c6b4bd,0,1) [2 errors]",
+      "SD vector 5: (data,corr,unc)=(1fb7f60800375c1d,0,0) != (1fb7f60800375c1d,0,1) [2 errors]",
+      "SD vector 7: (data,corr,unc)=(52dd74d68744d3c0,0,0) != (52dd74d68744d3c0,0,1) [2 errors]",
+      "SD vector 8: (data,corr,unc)=(1faff62800375c0d,0,0) != (1faff62800375c0d,0,1) [2 errors]",
+      "SD vector 9: (data,corr,unc)=(1862cf846dcfb595,0,0) != (1862cf846dcfb595,0,1) [4 errors]"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "S.clean: rtl 1577 != model 1562",
+      "S.det: rtl 748 != model 2354",
+      "S.silent: rtl 2449 != model 858"
+     ]
+    }
+   ]
+  },
+  "BUG_BCH_ENC_G": {
+   "desc": "BCH encoder generator polynomial has one wrong tap",
+   "caught": true,
+   "first": "codec: BE vector 0: codeword 58b01a01d0120739 != 58b01a01d012041a",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "BE vector 0: codeword 58b01a01d0120739 != 58b01a01d012041a",
+      "BE vector 1: codeword 2b74724b713d131b != 2b74724b713d10e2",
+      "BE vector 2: codeword 6eb9cfe11d98371e != 6eb9cfe11d9831b3",
+      "BE vector 3: codeword 6eb9cfe11d98371e != 6eb9cfe11d9831b3",
+      "BE vector 4: codeword 12082e4af6fc1992 != 12082e4af6fc1a47",
+      "BE vector 5: codeword 6eb9cfe11d98371e != 6eb9cfe11d9831b3",
+      "BE vector 6: codeword 44fd81cd57330106 != 44fd81cd57330d3f",
+      "BE vector 7: codeword 58b01a01d0120739 != 58b01a01d012041a"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "B.clean: rtl 0 != model 1606",
+      "B.corr: rtl 46 != model 3153",
+      "B.det: rtl 3163 != model 859",
+      "B.silent: rtl 3184 != model 775",
+      "B.fail: rtl 4751 != model 0",
+      "B: 4751 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_BCH_S3": {
+   "desc": "BCH syndrome S3 leaves out codeword bit 62",
+   "caught": true,
+   "first": "codec: BD vector 0: (data,corr,unc)=(58b43a01901a0,1,0) != (58b01a01d0120,1,0) [2 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "BD vector 0: (data,corr,unc)=(58b43a01901a0,1,0) != (58b01a01d0120,1,0) [2 errors]",
+      "BD vector 2: (data,corr,unc)=(6eb9cbc11d983,0,1) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 2: nerr 0 != 2",
+      "BD vector 3: (data,corr,unc)=(4eb9cfe13c983,1,0) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 5: (data,corr,unc)=(6eb9c6e51d883,1,0) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 6: (data,corr,unc)=(64ed818d17330,1,0) != (64e981cd17330,1,0) [3 errors]",
+      "BD vector 7: (data,corr,unc)=(50b81a01d0120,0,1) != (58b01a01d0120,1,0) [2 errors]",
+      "BD vector 7: nerr 0 != 2"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "B.clean: rtl 811 != model 1606",
+      "B.corr: rtl 1546 != model 3153",
+      "B.det: rtl 2254 != model 859",
+      "B.silent: rtl 1782 != model 775",
+      "B.fail: rtl 2402 != model 0",
+      "B: 2402 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_BCH_BM": {
+   "desc": "Berlekamp-Massey length-change condition uses < instead of <=",
+   "caught": true,
+   "first": "codec: BD vector 0: (data,corr,unc)=(58b01a01901a0,0,1) != (58b01a01d0120,1,0) [2 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "BD vector 0: (data,corr,unc)=(58b01a01901a0,0,1) != (58b01a01d0120,1,0) [2 errors]",
+      "BD vector 0: nerr 0 != 2",
+      "BD vector 1: (data,corr,unc)=(2f70724b713d1,0,1) != (2f70726b713d1,1,0) [3 errors]",
+      "BD vector 1: nerr 0 != 2",
+      "BD vector 2: (data,corr,unc)=(6eb9cbc11d983,0,1) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 2: nerr 0 != 2",
+      "BD vector 3: (data,corr,unc)=(6eb9cfe13c983,0,1) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 3: nerr 0 != 2"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "B.corr: rtl 0 != model 3153",
+      "B.det: rtl 4787 != model 859",
+      "B.silent: rtl 0 != model 775",
+      "B.fail: rtl 3153 != model 0",
+      "B: 3153 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_BCH_CHIEN": {
+   "desc": "Chien search evaluates alpha^-(i+1) (error positions off by one)",
+   "caught": true,
+   "first": "codec: BD vector 0: (data,corr,unc)=(58b01a01b01e0,1,0) != (58b01a01d0120,1,0) [2 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "BD vector 0: (data,corr,unc)=(58b01a01b01e0,1,0) != (58b01a01d0120,1,0) [2 errors]",
+      "BD vector 1: (data,corr,unc)=(2f70725b713d1,1,0) != (2f70726b713d1,1,0) [3 errors]",
+      "BD vector 2: (data,corr,unc)=(6eb9c9d11d983,1,0) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 3: (data,corr,unc)=(6eb9cfe12c183,1,0) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 5: (data,corr,unc)=(6eb9ce671d983,1,0) != (6eb9cfe11d983,1,0) [2 errors]",
+      "BD vector 6: (data,corr,unc)=(64ef81cd17330,1,0) != (64e981cd17330,1,0) [3 errors]",
+      "BD vector 7: (data,corr,unc)=(54bc1a01d0120,1,0) != (58b01a01d0120,1,0) [2 errors]",
+      "BD vector 10: (data,corr,unc)=(6fb3b694efa23,1,0) != (6cb3b68cefa23,1,0) [3 errors]"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "B.corr: rtl 300 != model 3153",
+      "B.silent: rtl 3628 != model 775",
+      "B.fail: rtl 2854 != model 0",
+      "B: 2854 words with <= t errors mishandled"
+     ]
+    }
+   ]
+  },
+  "BUG_BCH_ROOTCNT": {
+   "desc": "BCH decoder skips the root-count == deg(Lambda) check",
+   "caught": true,
+   "first": "codec: BD vector 9: (data,corr,unc)=(6f44fb1b784e2,1,0) != (6f44fb1b784e2,0,1) [3 errors]",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": false,
+     "errors": [
+      "BD vector 9: (data,corr,unc)=(6f44fb1b784e2,1,0) != (6f44fb1b784e2,0,1) [3 errors]",
+      "BD vector 9: nerr 2 != 0",
+      "BD vector 18: (data,corr,unc)=(16428f944092e,1,0) != (16428f944092e,0,1) [4 errors]",
+      "BD vector 18: nerr 2 != 0",
+      "BD vector 25: (data,corr,unc)=(73f34c9620e14,1,0) != (73f34c9620e14,0,1) [3 errors]",
+      "BD vector 25: nerr 2 != 0",
+      "BD vector 31: (data,corr,unc)=(5521b1a20cd2d,1,0) != (5521b1a20cd2d,0,1) [3 errors]",
+      "BD vector 31: nerr 2 != 0"
+     ]
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "B.corr: rtl 3156 != model 3153",
+      "B.det: rtl 20 != model 859",
+      "B.silent: rtl 1611 != model 775"
+     ]
+    }
+   ]
+  },
+  "BUG_HARN_POS": {
+   "desc": "harness: third error position may repeat the second (weight-3 words lose an error)",
+   "caught": true,
+   "first": "harness: S.det: rtl 2364 != model 2354",
+   "runs": [
+    {
+     "kind": "codec",
+     "pass": true,
+     "errors": []
+    },
+    {
+     "kind": "harness",
+     "pass": false,
+     "errors": [
+      "S.det: rtl 2364 != model 2354",
+      "S.silent: rtl 848 != model 858",
+      "B.corr: rtl 3181 != model 3153",
+      "B.det: rtl 843 != model 859",
+      "B.silent: rtl 763 != model 775"
+     ]
+    }
+   ]
+  }
+ }
+}

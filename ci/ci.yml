@@ -1,0 +1,79 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  model:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - run: pytest -q tests
+      - name: Generated tables up to date
+        run: python scripts/gen_tables.py --check
+
+  lint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Verilator
+        run: sudo apt-get update && sudo apt-get install -y verilator
+      - name: Lint RTL (-Wall)
+        run: |
+          verilator --version
+          for top in secded72_enc secded72_dec bch63_enc bch63_dec ecc_harness; do
+            verilator --lint-only -Wall -Irtl --top-module $top \
+              rtl/ecc_pkg.sv rtl/secded72_enc.sv rtl/secded72_dec.sv rtl/bch63_enc.sv \
+              rtl/bch63_dec.sv rtl/uart_tx.sv rtl/ecc_lane.sv rtl/ecc_harness.sv 2>&1 | tee lint_$top.log
+          done
+          echo "warnings: $(cat lint_*.log | grep -c '%Warning' || true)"
+          ! grep -q '%Error' lint_*.log
+
+  sim:
+    needs: model
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { variant: clean,              expect: pass }
+          - { variant: BUG_SECDED_HCOL,    expect: fail }
+          - { variant: BUG_SECDED_CHKPOS,  expect: fail }
+          - { variant: BUG_SECDED_NOMATCH, expect: fail }
+          - { variant: BUG_SECDED_DED,     expect: fail }
+          - { variant: BUG_BCH_ENC_G,      expect: fail }
+          - { variant: BUG_BCH_S3,         expect: fail }
+          - { variant: BUG_BCH_BM,         expect: fail }
+          - { variant: BUG_BCH_CHIEN,      expect: fail }
+          - { variant: BUG_BCH_ROOTCNT,    expect: fail }
+          - { variant: BUG_HARN_POS,       expect: fail }
+    name: verilator (${{ matrix.variant }}, expect ${{ matrix.expect }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Verilator
+        run: sudo apt-get update && sudo apt-get install -y verilator
+      - name: Vectors + harness vs Python model
+        run: |
+          python scripts/run_regression.py --sim verilator --only ${{ matrix.variant }} \
+            --expect ${{ matrix.expect }} --seeds 2 --hseeds 1 --hwords 20000
+      - name: UART logger on the harness report
+        if: matrix.variant == 'clean'
+        run: |
+          python scripts/uart_logger.py --file /tmp/ecc_build_verilator/clean/harness_s123456789abcdef_m0_g0.txt \
+            --check-seed 0123456789abcdef --mode 0 --csv ecc_log.csv
+          cat ecc_log.csv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sim-${{ matrix.variant }}
+          path: |
+            /tmp/ecc_build_verilator/*/build.log
+            /tmp/ecc_build_verilator/*/*.log
+            /tmp/ecc_build_verilator/*/harness_*.txt

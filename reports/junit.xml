@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<testsuite name="ecc" tests="26" failures="0">
+  <testcase classname="codec" name="codec_seed1_gap0" time="5.3"></testcase>
+  <testcase classname="codec" name="codec_seed2_gap10" time="4.1"></testcase>
+  <testcase classname="codec" name="codec_seed3_gap25" time="4.0"></testcase>
+  <testcase classname="codec" name="codec_seed4_gap40" time="3.9"></testcase>
+  <testcase classname="codec" name="codec_seed5_gap5" time="3.9"></testcase>
+  <testcase classname="codec" name="codec_seed6_gap15" time="3.9"></testcase>
+  <testcase classname="codec" name="codec_seed7_gap30" time="3.9"></testcase>
+  <testcase classname="codec" name="codec_seed8_gap50" time="4.1"></testcase>
+  <testcase classname="harness" name="harness_123456789abcdef_mode0_gap0" time="6.1"></testcase>
+  <testcase classname="harness" name="harness_123456789abcdef_mode1_gap0" time="5.4"></testcase>
+  <testcase classname="harness" name="harness_123456789abcdef_mode2_gap0" time="5.4"></testcase>
+  <testcase classname="harness" name="harness_123456789abcdef_mode3_gap0" time="5.6"></testcase>
+  <testcase classname="harness" name="harness_c0ffee5eed1234_mode0_gap20" time="5.2"></testcase>
+  <testcase classname="harness" name="harness_c0ffee5eed1234_mode1_gap20" time="5.3"></testcase>
+  <testcase classname="harness" name="harness_c0ffee5eed1234_mode2_gap20" time="5.2"></testcase>
+  <testcase classname="harness" name="harness_c0ffee5eed1234_mode3_gap20" time="5.3"></testcase>
+  <testcase classname="mutants" name="BUG_SECDED_HCOL"></testcase>
+  <testcase classname="mutants" name="BUG_SECDED_CHKPOS"></testcase>
+  <testcase classname="mutants" name="BUG_SECDED_NOMATCH"></testcase>
+  <testcase classname="mutants" name="BUG_SECDED_DED"></testcase>
+  <testcase classname="mutants" name="BUG_BCH_ENC_G"></testcase>
+  <testcase classname="mutants" name="BUG_BCH_S3"></testcase>
+  <testcase classname="mutants" name="BUG_BCH_BM"></testcase>
+  <testcase classname="mutants" name="BUG_BCH_CHIEN"></testcase>
+  <testcase classname="mutants" name="BUG_BCH_ROOTCNT"></testcase>
+  <testcase classname="mutants" name="BUG_HARN_POS"></testcase>
+</testsuite>

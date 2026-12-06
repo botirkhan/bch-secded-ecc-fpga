@@ -1,0 +1,72 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Sun Dec  6 15:40:17 2026
+| Host         : UAL-SD0119N0 running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 1 -nworst 1 -file {%TEMP%\ecc_synth\ooc_bch_dec_p4.0/critical_path.rpt}
+| Design       : ooc_bch_dec
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.961ns  (required time - arrival time)
+  Source:                 dut/g_bm[2].st_reg[3][l2][2]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Destination:            dut/g_bm[3].st_reg[4][l1][5]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@2.000ns period=4.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            4.000ns  (clk rise@4.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.908ns  (logic 1.076ns (21.925%)  route 3.832ns (78.075%))
+  Logic Levels:           5  (LUT4=2 LUT5=1 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 4.924 - 4.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  <hidden>
+                                                      0.000     0.000 r  clk
+                         net (fo=935, unset)          0.973     0.973    dut/clk
+    SLICE_X41Y39         FDRE                                         r  dut/g_bm[2].st_reg[3][l2][2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X41Y39         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  dut/g_bm[2].st_reg[3][l2][2]/Q
+                         net (fo=13, routed)          0.996     2.425    dut/g_bm[2].st_reg[3][l2][2]
+    SLICE_X37Y37         LUT4 (Prop_lut4_I3_O)        0.124     2.549 r  dut/g_bm[3].st[4][l2][2]_i_11/O
+                         net (fo=1, routed)           0.846     3.395    dut/g_bm[3].st[4][l2][2]_i_11_n_0
+    SLICE_X37Y37         LUT6 (Prop_lut6_I1_O)        0.124     3.519 r  dut/g_bm[3].st[4][l2][2]_i_6/O
+                         net (fo=2, routed)           0.650     4.168    dut/g_bm[3].st[4][l2][2]_i_6_n_0
+    SLICE_X37Y38         LUT6 (Prop_lut6_I1_O)        0.124     4.292 r  dut/g_bm[3].st[4][L][2]_i_5/O
+                         net (fo=15, routed)          0.402     4.694    dut/g_bm[3].st[4][L][2]_i_5_n_0
+    SLICE_X35Y39         LUT4 (Prop_lut4_I2_O)        0.124     4.818 r  dut/g_bm[3].st[4][l1][5]_i_2/O
+                         net (fo=1, routed)           0.939     5.757    dut/g_bm[3].st[4][l1][5]_i_2_n_0
+    SLICE_X37Y42         LUT5 (Prop_lut5_I0_O)        0.124     5.881 r  dut/g_bm[3].st[4][l1][5]_i_1/O
+                         net (fo=1, routed)           0.000     5.881    dut/g_bm[3].nxt[l1][5]
+    SLICE_X37Y42         FDRE                                         r  dut/g_bm[3].st_reg[4][l1][5]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        4.000     4.000 r  <hidden>
+                                                      0.000     4.000 r  clk
+                         net (fo=935, unset)          0.924     4.924    dut/clk
+    SLICE_X37Y42         FDRE                                         r  dut/g_bm[3].st_reg[4][l1][5]/C
+                         clock pessimism              0.000     4.924    <hidden>
+                         clock uncertainty           -0.035     4.889    <hidden>
+    SLICE_X37Y42         FDRE (Setup_fdre_C_D)        0.031     4.920    dut/g_bm[3].st_reg[4][l1][5]
+  -------------------------------------------------------------------
+                         required time                          4.920    <hidden>
+                         arrival time                          -5.881    <hidden>
+  -------------------------------------------------------------------
+                         slack                                 -0.961    <hidden>
+
+
+
+
